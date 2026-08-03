@@ -39,14 +39,8 @@ video {
   display: grid;
   font-size: 0.9rem;
   font-weight: 700;
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: 1fr auto;
   padding: 30px clamp(22px, 4vw, 64px) 18px;
-}
-
-.course-mark {
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .linkedin-link {
@@ -385,10 +379,6 @@ footer p:not(.eyebrow) {
 @media (max-width: 840px) {
   .site-header {
     grid-template-columns: 1fr auto;
-  }
-
-  .course-mark {
-    display: none;
   }
 
   .pill-nav {

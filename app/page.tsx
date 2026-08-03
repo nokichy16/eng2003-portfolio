@@ -49,7 +49,6 @@ export default function Home() {
         <a className="wordmark" href="#top" aria-label="Back to top">
           Noki Chowdhury
         </a>
-        <span className="course-mark">ENG 2003 / 2026</span>
         <a className="linkedin-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
           LinkedIn ↗
         </a>
