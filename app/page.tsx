@@ -46,12 +46,19 @@ export default function Home() {
   return (
     <main>
       <header className="site-header" id="top">
-        <a className="wordmark" href="#top" aria-label="Back to top">
-          Noki Chowdhury
-        </a>
-        <a className="linkedin-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
-          LinkedIn ↗
-        </a>
+        <div className="header-identity">
+          <a className="wordmark" href="#top" aria-label="Back to top">
+            Noki Chowdhury
+          </a>
+          <a
+            className="linkedin-link"
+            href="https://www.linkedin.com/in/noki-chowdhury-b7aa18315"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn profile ↗
+          </a>
+        </div>
       </header>
 
       <nav className="pill-nav" aria-label="Portfolio sections">
@@ -314,7 +321,11 @@ export default function Home() {
         </div>
         <div className="footer-links">
           <a href="#top">Back to top ↑</a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+          <a
+            href="https://www.linkedin.com/in/noki-chowdhury-b7aa18315"
+            target="_blank"
+            rel="noreferrer"
+          >
             LinkedIn profile ↗
           </a>
         </div>
