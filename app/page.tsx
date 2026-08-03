@@ -65,34 +65,30 @@ export default function Home() {
         <a href="#showcase">Showcase</a>
         <a href="#flapping-airfoil">CFD project</a>
         <a href="#reflection">Reflection</a>
-        <a href="#contact">Profile</a>
+        <a href="#about">About</a>
       </nav>
 
-      <section className="hero" aria-labelledby="portfolio-title">
+      <section className="hero" id="about" aria-labelledby="about-title">
         <div className="hero-copy">
-          <p className="eyebrow">Effective engineering communication</p>
-          <h1 id="portfolio-title">
-            Ideas become useful
-            <br />
-            when they become clear.
-          </h1>
-          <p className="hero-summary">
-            A portfolio about translating technical knowledge for real people—across scientific
-            handouts, research reports, interviews, and computational fluid dynamics.
+          <p className="eyebrow">Engineering Communication Portfolio</p>
+          <h1 id="about-title">About</h1>
+          <p className="portfolio-intro">
+            This portfolio showcases my engineering communication work, technical interests, and
+            computational fluid dynamics projects.
           </p>
-        </div>
-        <div className="hero-meta" aria-label="Portfolio summary">
-          <div>
-            <span>04</span>
-            <p>showcase projects</p>
-          </div>
-          <div>
-            <span>02</span>
-            <p>reflection parts</p>
-          </div>
-          <div>
-            <span>01</span>
-            <p>developing engineer</p>
+          <div className="about-text">
+            <p>
+              I am a third-year Mechanical Engineering student at York University with interests in
+              computational fluid dynamics, fluid mechanics, energy systems, and engineering design. I
+              enjoy connecting engineering theory with practical simulations and using visual results to
+              understand and communicate physical behaviour.
+            </p>
+            <p>
+              My projects include a hummingbird-inspired flapping-airfoil simulation using OpenFOAM and
+              a converging-diverging nozzle simulation with a mesh-independence study. Through these
+              projects, I have developed experience with transient CFD, dynamic meshes, simulation setup,
+              mesh evaluation, troubleshooting, and interpreting engineering results.
+            </p>
           </div>
         </div>
       </section>
